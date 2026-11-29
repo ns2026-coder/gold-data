@@ -1,6 +1,6 @@
 # gold-data
 
-Norman's raw gold (XAUUSD) price history, kept out of the Obsidian vault so the vault stays small and quick to sync. Research results, summaries and test write-ups stay in the vault (`ns2026-coder/obsidian-vault`).
+Norman's raw gold (XAUUSD) **1-minute** price history. The 5-minute, 15-minute, 1-hour and 4-hour candles live in `ns2026-coder/gold-candles`, built from this data. Both repos are kept out of the Obsidian vault so the vault stays small and quick to sync. Research results, summaries and test write-ups stay in the vault (`ns2026-coder/obsidian-vault`).
 
 ## Layout
 ```
