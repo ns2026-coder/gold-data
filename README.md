@@ -6,7 +6,7 @@ Norman's raw gold (XAUUSD) **1-minute** price history. The 5-minute, 15-minute, 
 ```
 xauusd/m1/bid/YYYY/xauusd_bid_m1_YYYY_MM.csv
 xauusd/m1/ask/YYYY/xauusd_ask_m1_YYYY_MM.csv
-audits/                         one note per imported month (row count, gaps, checks)
+audits/                         one note per imported year (row counts, gaps, checks)
 ```
 
 ## File format (as imported so far)
@@ -15,6 +15,7 @@ audits/                         one note per imported month (row count, gaps, ch
 - A full 31-day month has 44,640 rows.
 
 ## Rules
+- Imports are done **one year at a time**: all 12 months of bid and ask, one audit note, one commit per year. Keep the files monthly.
 - Any AI may read everything here.
 - Whoever runs an import owns those files and its audit note, and logs the import in its own Activity Log in the vault ([AI Rules](https://github.com/ns2026-coder/obsidian-vault/blob/main/AI%20Rules.md)).
 - Keep every file under 100 MB (monthly files are about 2 MB).
