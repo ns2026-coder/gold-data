@@ -1,0 +1,21 @@
+# gold-data
+
+Norman's raw gold (XAUUSD) price history, kept out of the Obsidian vault so the vault stays small and quick to sync. Research results, summaries and test write-ups stay in the vault (`ns2026-coder/obsidian-vault`).
+
+## Layout
+```
+xauusd/m1/bid/YYYY/xauusd_bid_m1_YYYY_MM.csv
+xauusd/m1/ask/YYYY/xauusd_ask_m1_YYYY_MM.csv
+audits/                         one note per imported month (row count, gaps, checks)
+```
+
+## File format (as imported so far)
+- One file per month and side. No header row.
+- Columns: `timestamp_ms_utc, open, high, low, close`, 1-minute candles.
+- A full 31-day month has 44,640 rows.
+
+## Rules
+- Any AI may read everything here.
+- Whoever runs an import owns those files and its audit note, and logs the import in its own Activity Log in the vault ([AI Rules](https://github.com/ns2026-coder/obsidian-vault/blob/main/AI%20Rules.md)).
+- Keep every file under 100 MB (monthly files are about 2 MB).
+- Never rewrite or delete history someone else imported. Raise it in the vault's `Decisions Needed.md` instead.
